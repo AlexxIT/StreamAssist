@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "name": "Izena",
+          "stream_source": "Transmisioaren URLa (RTSP/RTMP/HTTP)",
+          "camera_entity_id": "Kamera-entitatea"
+        },
+        "description": "Hautatu kameraren `entity_id` edo transmisioaren `source`"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "stream_source": "Transmisioaren URLa (RTSP/RTMP/HTTP)",
+          "camera_entity_id": "Kamera-entitatea",
+          "player_entity_id": "Erreproduzigailu-entitatea",
+          "stt_start_media": "STT hasteko multimedia-edukia",
+          "pipeline_id": "Laguntzailea (Ezarpenak > Ahots-laguntzaileak)"
+        }
+      }
+    }
+  }
+}
