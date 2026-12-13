@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "name": "Nombre",
+          "stream_source": "URL de la transmisión (RTSP/RTMP/HTTP)",
+          "camera_entity_id": "Entidad de cámara"
+        },
+        "description": "Selecciona el `entity_id` de la cámara o el `source` de la transmisión"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "stream_source": "URL de la transmisión (RTSP/RTMP/HTTP)",
+          "camera_entity_id": "Entidad de cámara",
+          "player_entity_id": "Entidad de reproductor",
+          "stt_start_media": "Contenido multimedia al iniciar STT",
+          "pipeline_id": "Asistente (Ajustes > Asistentes de voz)"
+        }
+      }
+    }
+  }
+}
